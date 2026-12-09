@@ -1,0 +1,47 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .blog-post-hero { @apply flex w-full flex-col items-start gap-5 bg-background px-md pt-6 pb-8 md:px-2xl md:pt-10 md:pb-12 lg:px-3xl; }
+  .blog-post-hero > * { @apply w-full; }
+  .blog-post-hero .blog-breadcrumb { @apply text-text-secondary text-xs leading-5; }
+  .blog-post-eyebrow { @apply font-gabarito text-primary text-xs font-semibold uppercase; }
+  .blog-post-hero h1 { @apply w-full max-w-none font-lora text-primary text-4xl leading-[1.02] font-bold tracking-[-0.04em] md:text-6xl lg:text-8xl; }
+  .blog-post-excerpt { @apply w-full max-w-none text-text-secondary text-xs leading-5 md:text-sm; }
+  .blog-post-byline { @apply text-text-primary text-xs; }
+  .blog-post-cover { @apply relative aspect-[1.7] w-full overflow-hidden; }
+  .blog-post-cover img { @apply object-cover; }
+  .blog-post-cover figcaption { @apply mt-2 text-text-secondary text-[10px] leading-4; }
+  .blog-post-reading { @apply grid grid-cols-1 items-start gap-8 px-md py-8 md:px-2xl md:py-12 lg:grid-cols-[minmax(130px,250px)_minmax(0,1fr)] lg:gap-12 lg:px-3xl lg:py-16; }
+  .blog-story-sidebar { @apply sticky top-8 hidden flex-col gap-8 lg:flex; }
+  .blog-story-toc { @apply flex flex-wrap gap-2 lg:flex-col lg:items-start; }
+  .blog-story-toc h2 { @apply mb-1 w-full font-gabarito text-primary text-[10px] font-semibold; }
+  .blog-story-toc a { @apply text-primary text-[10px] leading-5 no-underline hover:underline; }
+  .blog-story-tools { @apply flex flex-wrap items-center gap-2; }
+  .blog-story-tools > p { @apply mr-2 w-full text-text-secondary text-[10px]; }
+  .blog-story-tools button { @apply text-primary text-[10px] hover:underline; }
+  .blog-story-tools span { @apply text-success text-[10px]; }
+  .blog-story-mobile-tools { @apply flex flex-col gap-5 lg:hidden; }
+  .blog-story-content { @apply flex min-w-0 flex-col gap-5; }
+  .blog-story-intro, .blog-story-section p { @apply text-text-secondary text-xs leading-5 md:text-sm md:leading-6; }
+  .blog-story-section { @apply scroll-mt-8; }
+  .blog-story-section h2 { @apply mb-3 font-lora text-primary text-xl leading-tight font-bold md:text-3xl; }
+  .blog-story-section p + p { @apply mt-3; }
+  .blog-story-section blockquote { @apply mt-5 bg-accent px-4 py-4 font-lora text-primary text-xl leading-tight font-bold md:px-6 md:py-5 md:text-3xl; }
+  .blog-story-tags { @apply flex flex-wrap gap-2 pt-2; }
+  .blog-story-tag { @apply rounded-full border border-border px-3 py-2 text-text-primary text-[10px]; }
+  .blog-story-tag-active { @apply border-primary bg-primary text-background; }
+  .blog-author-card { @apply bg-surface p-4 md:p-6; }
+  .blog-author-card h2 { @apply font-lora text-primary text-lg font-bold md:text-2xl; }
+  .blog-author-card p { @apply mt-2 text-text-secondary text-[10px] leading-4 md:text-xs md:leading-5; }
+  .blog-story-action { @apply inline-flex w-fit rounded-full bg-primary px-4 py-3 text-background text-xs no-underline; }
+  .blog-story-placeholder { @apply rounded-lg bg-surface p-4 text-text-secondary text-sm; }
+  .blog-related-stories { @apply flex flex-col items-start gap-5 bg-background px-md py-10 md:px-2xl md:py-14 lg:px-3xl lg:py-20; }
+  .blog-related-stories > p, .blog-next-meal > p:first-child { @apply font-gabarito text-primary text-[10px] font-semibold; }
+  .blog-related-stories > h2 { @apply font-lora text-primary text-3xl leading-tight font-bold md:text-5xl; }
+  .blog-related-stories .journal-grid { @apply grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3; }
+  .blog-next-meal { @apply flex flex-col items-start gap-5 bg-accent px-md py-10 md:px-2xl md:py-14 lg:px-3xl lg:py-20; }
+  .blog-next-meal h2 { @apply font-lora text-primary text-4xl leading-tight font-bold tracking-[-0.04em] md:text-6xl; }
+  .blog-next-meal > p:not(:first-child) { @apply text-text-secondary text-xs md:text-sm; }
+  .blog-next-meal a { @apply rounded-full bg-primary px-4 py-3 text-background text-xs no-underline; }
+  @media (min-width: 768px) { .blog-post-hero { @apply gap-6; } .blog-post-cover { @apply aspect-[2.2]; } }
+}

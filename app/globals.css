@@ -1,26 +1,99 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "../components/animate/motion.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Font families */
+  --font-funnel-sans: var(--font-inter), 'Funnel Sans', sans-serif;
+  --font-gabarito: var(--font-gabarito), 'Gabarito', sans-serif;
+  --font-lora: var(--font-lora), 'Lora', serif;
+  --font-inter: var(--font-inter), 'Inter', sans-serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Colors from design system */
+  --color-background: #FFF8E9;
+  --color-surface: #FFFFFF;
+  --color-primary: #C93220;
+  --color-border: #DDCBBA;
+  --color-text-primary: #38231E;
+  --color-text-secondary: #796157;
+  --color-accent: #F5D96B;
+  --color-success: #51633D;
+  --color-white: #FFFFFF;
+
+  /* Font sizes from design system */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 27px;
+  --text-4xl: 31px;
+  --text-5xl: 34px;
+  --text-6xl: 36px;
+  --text-7xl: 40px;
+  --text-8xl: 46px;
+  --text-9xl: 62px;
+  --text-10xl: 64px;
+  --text-11xl: 66px;
+  --text-12xl: 78px;
+  --text-13xl: 112px;
+
+  /* Line heights from design system */
+  --leading-xs: 15px;
+  --leading-sm: 17px;
+  --leading-md: 18px;
+  --leading-base: 20px;
+  --leading-lg: 22px;
+  --leading-xl: 26px;
+  --leading-2xl: 29px;
+  --leading-3xl: 35px;
+  --leading-4xl: 37px;
+  --leading-5xl: 41px;
+  --leading-6xl: 55px;
+  --leading-7xl: 63px;
+  --leading-8xl: 65px;
+  --leading-9xl: 67px;
+  --leading-10xl: 80px;
+  --leading-11xl: 102px;
+
+  /* Font weights from design system */
+  --font-weight-light: 400;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Spacing from design system */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+  --spacing-4xl: 80px;
+  --spacing-5xl: 96px;
+
+  /* Border radius from design system */
+  --radius-token-sm: 4px;
+  --radius-token-md: 8px;
+  --radius-token-lg: 12px;
+  --radius-token-xl: 16px;
+  --radius-token-2xl: 24px;
+  --radius-token-full: 9999px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-inter), 'Funnel Sans', sans-serif;
+}
+
+.font-lora {
+  font-family: var(--font-lora), 'Lora', serif;
+}
+
+.font-gabarito {
+  font-family: var(--font-gabarito), 'Gabarito', sans-serif;
 }

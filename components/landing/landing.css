@@ -1,0 +1,220 @@
+@reference "../../app/globals.css";
+
+@layer components {
+
+  /* Shared component styles */
+  .landing-eyebrow {
+    @apply text-primary text-sm leading-xs font-semibold;
+  }
+
+  .landing-heading {
+    @apply font-lora text-primary text-13xl leading-[114px] font-bold tracking-[-0.04em];
+  }
+
+  .landing-heading-lg {
+    @apply font-lora text-primary text-11xl leading-9xl font-bold tracking-[-0.04em];
+  }
+
+  .landing-heading-md {
+    @apply font-lora text-primary text-10xl leading-8xl font-bold tracking-[-0.04em];
+  }
+
+  .landing-heading-sm {
+    @apply font-lora text-primary text-5xl leading-3xl font-bold tracking-[-0.04em];
+  }
+
+  .landing-heading-conversion {
+    @apply font-lora text-primary text-12xl leading-10xl font-bold tracking-[-0.04em];
+  }
+
+  .landing-body {
+    @apply text-text-secondary text-base leading-7;
+  }
+
+  .landing-body-small {
+    @apply text-text-secondary text-sm leading-lg;
+  }
+
+  .landing-caption {
+    @apply font-gabarito text-text-secondary text-xs leading-md;
+  }
+
+  .landing-label {
+    @apply font-gabarito text-text-primary text-sm leading-lg;
+  }
+
+  .landing-price {
+    @apply font-gabarito text-primary text-2xl leading-7;
+  }
+
+  .landing-button-primary {
+    @apply flex justify-center items-center gap-2.5 px-5 py-3 bg-primary rounded-full text-background text-base leading-7;
+  }
+
+  .landing-button-secondary {
+    @apply flex justify-center items-center gap-2.5 px-5 py-[11px] bg-background border border-primary rounded-full text-primary text-base leading-7;
+  }
+
+  .landing-button-secondary-long {
+    @apply flex justify-center items-center gap-2.5 px-[40px] py-[11px] bg-background border border-primary rounded-full text-primary text-base leading-7;
+  }
+
+  /* Header styles */
+  .landing-header {
+    @apply flex flex-col;
+  }
+
+  .landing-announcement {
+    @apply flex justify-center items-start py-[9px] px-5 bg-primary overflow-hidden;
+  }
+
+  .landing-announcement-text {
+    @apply text-background text-sm leading-xs whitespace-nowrap flex items-center;
+    animation: scroll 15s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .landing-announcement-text {
+      animation: none;
+    }
+  }
+
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(-33.33%);
+    }
+  }
+
+  .landing-navigation {
+    @apply flex justify-between items-center px-3xl h-[98px] border-b border-border;
+  }
+
+  .landing-logo {
+    @apply font-lora text-primary text-4xl leading-4xl font-extrabold tracking-[-0.05em];
+  }
+
+  .landing-nav-link {
+    @apply font-gabarito text-text-primary text-sm leading-5 font-medium;
+  }
+
+  .landing-cart {
+    @apply text-primary text-sm leading-sm;
+  }
+
+  /* Hero styles */
+  .landing-hero {
+    @apply flex flex-col items-start px-3xl py-[54px] gap-xl bg-background;
+  }
+
+  .landing-hero-editorial {
+    @apply flex items-end gap-11 w-full;
+  }
+
+  .landing-hero-headline {
+    @apply flex flex-col items-start gap-5 flex-1;
+  }
+
+  .landing-hero-introduction {
+    @apply flex flex-col items-start gap-lg w-[460px];
+  }
+
+  .landing-hero-visual {
+    @apply relative w-full h-[470px];
+  }
+
+  .landing-kitchen-seal {
+    @apply absolute right-[51.76px] bottom-[78px] w-[142px] h-[142px] bg-accent rounded-full flex flex-col justify-center items-center gap-1.5 rotate-[8deg];
+  }
+
+  .landing-kitchen-seal-text {
+    @apply font-gabarito text-primary text-[17px] leading-5 text-center font-bold rotate-[8deg];
+  }
+
+  .landing-hero-caption {
+    @apply flex justify-between items-start w-full;
+  }
+
+  /* About styles */
+  .landing-about {
+    @apply flex flex-col items-start px-3xl py-4xl gap-10 bg-background;
+  }
+
+  .landing-story-split {
+    @apply flex items-center gap-4xl w-full;
+  }
+
+  .landing-story-image {
+    @apply relative w-[500px] h-[500px] flex-shrink-0;
+  }
+
+  .landing-story-copy {
+    @apply flex flex-col items-start gap-7 flex-1;
+  }
+
+  /* Featured Menu styles */
+  .landing-featured-menu {
+    @apply flex flex-col items-start px-3xl py-4xl gap-10 bg-background;
+  }
+
+  .landing-section-heading {
+    @apply flex justify-between items-end w-full;
+  }
+
+  .landing-section-heading-block {
+    @apply flex flex-col items-start gap-[18px];
+  }
+
+  .landing-product-grid {
+    @apply grid grid-cols-3 gap-xl w-full;
+  }
+
+  .landing-product-card {
+    @apply flex flex-col items-start gap-md;
+  }
+
+  .landing-product-image {
+    @apply relative w-full h-[310px];
+  }
+
+  .landing-product-overlay {
+    @apply absolute bottom-0 left-0 right-0 p-2.5;
+  }
+
+  .landing-product-name {
+    @apply font-lora text-background text-3xl leading-7 font-normal;
+  }
+
+  .landing-product-meta {
+    @apply flex justify-between items-start w-full;
+  }
+
+  .landing-availability {
+    @apply font-gabarito text-success text-xs leading-sm font-medium tracking-[0.004em];
+  }
+
+  .landing-dietary {
+    @apply font-gabarito text-text-secondary text-xs leading-md;
+  }
+
+  /* Services styles */
+  .landing-services {
+    @apply flex flex-col items-start px-3xl py-4xl gap-10 bg-surface;
+  }
+
+  .landing-service-cards {
+    @apply flex items-start gap-xl w-full;
+  }
+
+  .landing-service-card {
+    @apply flex flex-col justify-between items-start gap-[18px] flex-1;
+  }
+
+  .landing-service-image {
+    @apply relative w-full h-[250px];
+  }
+
+}

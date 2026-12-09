@@ -1,0 +1,43 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .checkout-hero { @apply flex flex-col items-start gap-4 px-md pt-5 pb-8 md:px-2xl md:pt-14 md:pb-0 lg:px-3xl lg:pt-16; }
+  .checkout-back-mobile { @apply text-primary text-xs md:hidden; }
+  .checkout-breadcrumb { @apply font-gabarito text-primary text-xs font-semibold; }
+  .checkout-hero h1 { @apply font-lora text-primary text-4xl leading-[1.02] font-bold tracking-[-0.04em] md:text-7xl lg:text-10xl; }
+  .checkout-intro { @apply text-text-secondary text-xs leading-5 md:text-sm; }
+  .checkout-layout { @apply grid grid-cols-1 items-start gap-8 px-md pb-10 md:px-2xl md:pb-16 lg:grid-cols-[minmax(0,1.95fr)_minmax(300px,1fr)] lg:gap-16 lg:px-3xl lg:pt-28 lg:pb-20; }
+  .checkout-form-column { @apply flex min-w-0 flex-col; }
+  .checkout-section { @apply border-b border-border py-6 first:pt-0 md:py-8; }
+  .checkout-section > h2 { @apply mb-6 font-gabarito text-primary text-xs font-semibold; }
+  .checkout-pills { @apply mb-5 flex flex-wrap gap-2; }
+  .checkout-pill { @apply rounded-full border border-border px-4 py-2.5 text-text-primary text-xs; }
+  .checkout-pill-active { @apply border-primary bg-primary text-background; }
+  .checkout-delivery-callout { @apply bg-accent px-4 py-4 md:px-5 md:py-5; }
+  .checkout-delivery-callout strong { @apply font-lora text-primary text-lg md:text-xl; }
+  .checkout-delivery-callout p { @apply mt-2 text-text-secondary text-xs leading-5; }
+  .checkout-fields { @apply grid gap-5; }
+  .checkout-two-columns { @apply grid-cols-1 sm:grid-cols-2; }
+  .checkout-field { @apply flex min-w-0 flex-col gap-2 text-text-primary text-xs; }
+  .checkout-field-wide { @apply sm:col-span-2; }
+  .checkout-field input { @apply w-full rounded-lg border border-border bg-surface px-4 py-3 text-text-secondary text-xs placeholder:text-text-secondary focus:border-primary focus:outline-none; }
+  .checkout-helper { @apply mt-5 text-text-secondary text-xs leading-5; }
+  .checkout-address-note { @apply text-text-secondary text-sm; }
+  .checkout-payment-section { @apply border-b-0; }
+  .checkout-payment-panel { @apply flex flex-col gap-5 bg-surface p-4 md:p-6; }
+  .checkout-payment-panel > p:first-child { @apply text-text-primary text-xs; }
+  .checkout-payment-note { @apply text-text-secondary text-[10px] leading-4; }
+  .checkout-terms { @apply flex items-start gap-2 py-5 text-text-secondary text-xs leading-5; }
+  .checkout-terms input { @apply mt-0.5 accent-primary; }
+  .checkout-sidebar { @apply order-2 flex flex-col items-start gap-5; }
+  .checkout-sidebar .cart-summary { @apply w-full; }
+  .checkout-sidebar .cart-summary-items { @apply flex flex-col gap-1; }
+  .checkout-sidebar .cart-summary-help { @apply text-text-secondary text-xs leading-5; }
+  .checkout-back-desktop { @apply hidden rounded-full border border-primary px-5 py-3 text-primary text-sm md:inline-flex; }
+  .checkout-customer-care { @apply w-full border border-border p-5 md:p-6; }
+  .checkout-customer-care h2 { @apply mb-3 font-lora text-primary text-2xl font-bold; }
+  .checkout-customer-care p { @apply mb-3 text-text-secondary text-xs leading-5; }
+  .checkout-customer-care a { @apply text-primary text-xs; }
+  @media (min-width: 768px) { .checkout-back-mobile { @apply hidden; } }
+  @media (min-width: 1024px) { .checkout-sidebar { @apply order-none; } }
+}

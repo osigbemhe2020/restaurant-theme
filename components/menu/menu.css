@@ -1,0 +1,194 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  /* Menu Hero */
+  .menu-hero {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-3xl lg:py-4xl gap-6 md:gap-8 bg-background;
+  }
+  .menu-hero-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-xs font-semibold uppercase tracking-wider;
+  }
+  .menu-hero-heading {
+    @apply font-lora text-primary text-5xl md:text-8xl lg:text-11xl leading-[1.05] font-bold tracking-[-0.04em];
+  }
+  .menu-hero-lead {
+    @apply font-funnel-sans text-text-secondary text-base md:text-lg leading-7 max-w-[754px];
+  }
+
+  /* Category Specific Hero */
+  .menu-category-intro {
+    @apply flex flex-col items-start px-6 py-10 md:px-10 md:py-14 lg:px-3xl lg:py-4xl gap-6 md:gap-8 lg:gap-10 bg-background;
+  }
+  .menu-breadcrumb {
+    @apply font-funnel-sans text-text-secondary text-sm leading-lg;
+  }
+  .menu-category-hero {
+    @apply flex flex-col-reverse lg:flex-row items-center justify-between gap-8 lg:gap-[72px] w-full;
+  }
+  .menu-category-info {
+    @apply flex flex-col items-start gap-5 lg:gap-7 flex-1 max-w-[680px];
+  }
+  .menu-category-heading {
+    @apply font-lora text-primary text-5xl md:text-8xl lg:text-[96px] leading-[1.02] font-bold tracking-[-0.04em];
+  }
+  .menu-browse-btn {
+    @apply inline-flex justify-center items-center px-5 py-3 bg-background border border-primary rounded-full text-primary font-funnel-sans text-base font-normal hover:bg-primary/5 transition-colors cursor-pointer;
+  }
+  .menu-category-oval-image {
+    @apply relative w-[280px] h-[240px] sm:w-[360px] sm:h-[300px] md:w-[460px] md:h-[390px] lg:w-[560px] lg:h-[480px] rounded-[140px] sm:rounded-[180px] md:rounded-[230px] lg:rounded-[280px] overflow-hidden flex-shrink-0;
+  }
+
+  /* Catalog Container */
+  .menu-catalog {
+    @apply flex flex-col items-start px-6 py-8 md:px-10 md:py-12 lg:px-3xl lg:py-4xl gap-6 md:gap-8 bg-background;
+  }
+
+  /* Toolbar & Filter Rows */
+  .menu-fulfilment-bar {
+    @apply flex flex-col md:flex-row justify-between items-start md:items-center pb-6 border-b border-border w-full gap-4;
+  }
+  .menu-mode-chips {
+    @apply flex items-center gap-2.5 flex-wrap;
+  }
+  .menu-chip-active {
+    @apply px-5 py-2.5 bg-primary text-background rounded-full font-funnel-sans text-sm font-medium border border-primary;
+  }
+  .menu-chip {
+    @apply px-5 py-2.5 bg-background text-text-primary rounded-full font-funnel-sans text-sm font-medium border border-border hover:border-primary transition-colors;
+  }
+  .menu-fulfilment-info {
+    @apply font-funnel-sans text-text-primary text-sm leading-5 font-normal;
+  }
+
+  .menu-category-bar {
+    @apply flex items-center gap-2.5 pb-6 border-b border-border w-full flex-wrap;
+  }
+
+  .menu-filter-search-row {
+    @apply flex flex-col lg:flex-row items-stretch lg:items-center gap-4 w-full;
+  }
+  .menu-search-input {
+    @apply px-4 py-3 bg-surface border border-border rounded-token-md font-funnel-sans text-sm text-text-primary placeholder:text-text-secondary w-full lg:w-[420px] focus:outline-none focus:border-primary;
+  }
+  .menu-dietary-chips {
+    @apply flex items-center gap-2 flex-wrap;
+  }
+  .menu-dietary-chip-active {
+    @apply px-4 py-2 bg-primary text-background rounded-full font-funnel-sans text-xs md:text-sm font-medium border border-primary;
+  }
+  .menu-dietary-chip {
+    @apply px-4 py-2 bg-background text-text-primary rounded-full font-funnel-sans text-xs md:text-sm font-medium border border-border hover:border-primary transition-colors;
+  }
+
+  .menu-count-sort-row {
+    @apply flex flex-col sm:flex-row justify-between items-start sm:items-center w-full py-2 gap-2;
+  }
+  .menu-count-text {
+    @apply font-funnel-sans text-text-secondary text-xs md:text-sm;
+  }
+  .menu-sort-text {
+    @apply font-funnel-sans text-primary text-xs md:text-sm font-medium cursor-pointer hover:underline;
+  }
+
+  /* Product Grid */
+  .menu-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-8 lg:gap-8 w-full;
+  }
+
+  /* Product Card */
+  .menu-card-link {
+    @apply w-full no-underline hover:no-underline;
+  }
+  .menu-card {
+    @apply flex flex-col items-start gap-4 w-full h-full;
+  }
+  .menu-card-visual {
+    @apply relative w-full h-[260px] sm:h-[300px] md:h-[310px] overflow-hidden rounded-t-[120px] md:rounded-t-[140px] rounded-b-none;
+  }
+  .menu-card-overlay {
+    @apply absolute inset-0 bg-gradient-to-t from-[#23120B]/85 via-transparent to-transparent flex flex-col justify-end p-5;
+  }
+  .menu-card-category {
+    @apply font-funnel-sans text-background/80 text-xs uppercase tracking-wider mb-1;
+  }
+  .menu-card-name {
+    @apply font-lora text-background text-2xl md:text-3xl font-normal leading-tight;
+  }
+
+  .menu-card-meta {
+    @apply flex justify-between items-center w-full pt-1;
+  }
+  .menu-card-price {
+    @apply font-gabarito text-primary text-2xl font-normal;
+  }
+  .menu-card-avail-instock {
+    @apply font-gabarito text-success text-xs font-medium tracking-wide flex items-center gap-1.5;
+  }
+  .menu-card-avail-limited {
+    @apply font-gabarito text-primary text-xs font-medium tracking-wide flex items-center gap-1.5;
+  }
+
+  .menu-card-desc {
+    @apply font-funnel-sans text-text-secondary text-sm leading-relaxed;
+  }
+  .menu-card-dietary {
+    @apply font-funnel-sans text-text-secondary text-xs;
+  }
+  .menu-btn-primary {
+    @apply w-full py-3.5 px-5 bg-primary text-background font-funnel-sans text-base font-normal rounded-full text-center hover:opacity-90 transition-opacity mt-1;
+  }
+  .menu-btn-secondary {
+    @apply w-full py-3.5 px-5 bg-background text-primary border border-primary font-funnel-sans text-base font-normal rounded-full text-center hover:bg-primary/5 transition-colors mt-1;
+  }
+
+  /* Pagination */
+  .menu-pagination {
+    @apply flex flex-col items-start gap-4 pt-6 pb-2 w-full border-t border-border mt-4;
+  }
+  .menu-pagination-summary {
+    @apply font-funnel-sans text-text-secondary text-sm;
+  }
+  .menu-pagination-list {
+    @apply flex items-center gap-2.5 flex-wrap;
+  }
+  .menu-page-chip-active {
+    @apply w-11 h-11 flex items-center justify-center bg-primary text-background rounded-full font-funnel-sans text-sm font-medium;
+  }
+  .menu-page-chip {
+    @apply w-11 h-11 flex items-center justify-center bg-background text-text-primary border border-border rounded-full font-funnel-sans text-sm font-medium hover:border-primary transition-colors;
+  }
+  .menu-page-next {
+    @apply px-5 h-11 flex items-center justify-center bg-background text-text-primary border border-border rounded-full font-funnel-sans text-sm font-medium hover:border-primary transition-colors;
+  }
+
+  /* Allergen Note */
+  .menu-allergen {
+    @apply flex flex-col items-start p-6 md:p-8 bg-surface border border-border rounded-token-md gap-3 w-full mt-6;
+  }
+  .menu-allergen-heading {
+    @apply font-lora text-primary text-2xl md:text-3xl font-bold;
+  }
+  .menu-allergen-desc {
+    @apply font-funnel-sans text-text-secondary text-sm md:text-base leading-relaxed;
+  }
+  .menu-allergen-contact {
+    @apply font-funnel-sans text-primary text-sm font-semibold hover:underline;
+  }
+
+  /* Conversion Callout */
+  .menu-conversion {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-3xl lg:py-4xl gap-6 md:gap-8 bg-accent;
+  }
+  .menu-conversion-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-xs font-semibold uppercase tracking-wider;
+  }
+  .menu-conversion-heading {
+    @apply font-lora text-primary text-4xl md:text-7xl lg:text-9xl leading-[1.05] font-bold tracking-[-0.04em];
+  }
+  .menu-conversion-desc {
+    @apply font-funnel-sans text-text-secondary text-base md:text-lg leading-7 max-w-[754px];
+  }
+  .menu-conversion-btn {
+    @apply inline-flex justify-center items-center gap-2.5 px-6 py-3.5 bg-primary rounded-full text-background text-base font-normal leading-6 hover:opacity-90 transition-opacity mt-2;
+  }
+}

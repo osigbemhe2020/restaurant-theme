@@ -1,0 +1,281 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  /* Blog Hero */
+  .blog-hero {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-[#FFF8E9];
+  }
+
+  .blog-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-[18px] font-semibold uppercase;
+  }
+
+  .blog-heading {
+    @apply font-lora text-primary text-5xl md:text-7xl lg:text-[90px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .blog-description {
+    @apply font-funnel-sans text-[#796157] text-base leading-7 max-w-[720px];
+  }
+
+  /* Featured Post */
+  .featured-post {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-white;
+  }
+
+  .featured-article {
+    @apply flex flex-col lg:flex-row items-center gap-10 lg:gap-16 w-full;
+  }
+
+  .featured-image {
+    @apply relative w-full lg:w-[660px] h-[400px] lg:h-[470px] rounded-[140px] lg:rounded-[180px] overflow-hidden flex-shrink-0;
+  }
+
+  .featured-copy {
+    @apply flex flex-col items-start gap-6 w-full lg:w-[588px];
+  }
+
+  .featured-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-[18px] font-semibold uppercase;
+  }
+
+  .featured-heading {
+    @apply font-lora text-primary text-4xl md:text-5xl lg:text-[64px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .featured-description {
+    @apply font-funnel-sans text-[#796157] text-base leading-7;
+  }
+
+  .featured-meta {
+    @apply font-funnel-sans text-[#796157] text-sm leading-lg;
+  }
+
+  .featured-action {
+    @apply inline-flex justify-center items-center px-5 py-3 bg-primary rounded-full text-[#FFF8E9] text-base font-normal leading-6 hover:opacity-90 transition-opacity no-underline;
+  }
+
+  /* Journal Archive */
+  .journal-archive {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-[#FFF8E9];
+  }
+
+  .journal-category-nav {
+    @apply flex items-center gap-2.5 flex-wrap;
+  }
+
+  .journal-chip {
+    @apply px-5 py-3 bg-[#FFF8E9] text-text-primary rounded-full font-funnel-sans text-sm leading-lg border border-[#DDCBBA];
+  }
+
+  .journal-chip-active {
+    @apply px-5 py-3 bg-primary text-[#FFF8E9] rounded-full font-funnel-sans text-sm leading-lg border border-[#DDCBBA];
+  }
+
+  .archive-tools {
+    @apply flex flex-col md:flex-row items-end md:items-center gap-8 w-full;
+  }
+
+  .search-field {
+    @apply flex flex-col items-start gap-2.5 flex-1 w-full;
+  }
+
+  .field-label {
+    @apply font-funnel-sans text-text-primary text-sm leading-lg;
+  }
+
+  .search-input {
+    @apply w-full px-4 py-4 bg-white border border-[#DDCBBA] rounded-token-md font-funnel-sans text-sm text-[#796157] placeholder:text-[#796157] focus:outline-none focus:border-primary;
+  }
+
+  .archive-sort {
+    @apply font-funnel-sans text-primary text-sm leading-lg cursor-pointer hover:underline;
+  }
+
+  /* Journal Grid */
+  .journal-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full;
+  }
+
+  /* Blog Post Card */
+  .blog-post-card {
+    @apply flex flex-col items-start gap-4.5 w-full;
+  }
+
+  .post-image {
+    @apply relative w-full h-[280px] overflow-hidden rounded-token-lg;
+  }
+
+  .post-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-[18px] font-semibold uppercase;
+  }
+
+  .post-heading {
+    @apply font-lora text-primary text-2xl md:text-3xl lg:text-[34px] leading-[102%] font-bold tracking-[-0.04em] min-h-[72px];
+  }
+
+  .post-description {
+    @apply font-funnel-sans text-[#796157] text-sm leading-lg min-h-[66px];
+  }
+
+  .post-meta {
+    @apply font-gabarito text-[#796157] text-xs leading-[18px];
+  }
+
+  .post-link {
+    @apply font-funnel-sans text-primary text-base leading-7 hover:underline no-underline;
+  }
+
+  /* Pagination */
+  .pagination {
+    @apply flex flex-col items-center gap-6 pt-6 w-full;
+  }
+
+  .pagination-summary {
+    @apply font-funnel-sans text-[#796157] text-sm leading-lg;
+  }
+
+  .pagination-nav {
+    @apply flex items-center gap-2.5 flex-wrap;
+  }
+
+  .page-chip {
+    @apply w-11 h-11 flex items-center justify-center bg-[#FFF8E9] text-text-primary border border-[#DDCBBA] rounded-full font-funnel-sans text-sm font-medium hover:border-primary transition-colors;
+  }
+
+  .page-chip-active {
+    @apply w-11 h-11 flex items-center justify-center bg-primary text-[#FFF8E9] rounded-full font-funnel-sans text-sm font-medium;
+  }
+
+  .page-chip-next {
+    @apply px-5 h-11 flex items-center justify-center bg-[#FFF8E9] text-text-primary border border-[#DDCBBA] rounded-full font-funnel-sans text-sm font-medium hover:border-primary transition-colors;
+  }
+
+  /* Newsletter */
+  .newsletter {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-[#F5D96B];
+  }
+
+  .newsletter-split {
+    @apply flex flex-col lg:flex-row items-center gap-10 lg:gap-16 w-full;
+  }
+
+  .newsletter-copy {
+    @apply flex flex-col items-start gap-5 flex-1;
+  }
+
+  .newsletter-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-[18px] font-semibold uppercase;
+  }
+
+  .newsletter-heading {
+    @apply font-lora text-primary text-4xl md:text-5xl lg:text-[56px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .newsletter-description {
+    @apply font-funnel-sans text-[#796157] text-base leading-7;
+  }
+
+  .newsletter-form {
+    @apply flex flex-col items-start gap-4 w-full lg:w-[500px];
+  }
+
+  .newsletter-action {
+    @apply px-5 py-3 bg-primary rounded-full text-[#FFF8E9] text-base font-normal leading-6 text-center hover:opacity-90 transition-opacity;
+  }
+
+  .newsletter-note {
+    @apply font-funnel-sans text-[#796157] text-sm leading-lg;
+  }
+
+  /* Blog Category Intro */
+  .blog-category-intro {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-[#FFF8E9];
+  }
+
+  .blog-breadcrumb {
+    @apply font-funnel-sans text-[#796157] text-sm leading-lg;
+  }
+
+  .category-editorial {
+    @apply flex flex-col lg:flex-row items-center gap-10 lg:gap-[70px] w-full;
+  }
+
+  .category-copy {
+    @apply flex flex-col items-start gap-6 w-full lg:w-[682px];
+  }
+
+  .category-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-[18px] font-semibold uppercase;
+  }
+
+  .category-heading {
+    @apply font-lora text-primary text-4xl md:text-6xl lg:text-[88px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .category-description {
+    @apply font-funnel-sans text-[#796157] text-base leading-7;
+  }
+
+  .category-editor {
+    @apply font-funnel-sans text-primary text-sm leading-lg;
+  }
+
+  .category-photograph {
+    @apply relative w-full lg:w-[560px] h-[400px] lg:h-[460px] rounded-[140px] lg:rounded-[230px] overflow-hidden flex-shrink-0;
+  }
+
+  /* Category Posts */
+  .category-posts {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-[#FFF8E9];
+  }
+
+  .category-nav {
+    @apply flex items-center gap-2.5 flex-wrap;
+  }
+
+  .category-chip {
+    @apply px-5 py-3 bg-[#FFF8E9] text-text-primary rounded-full font-funnel-sans text-sm leading-lg border border-[#DDCBBA];
+  }
+
+  .category-chip-active {
+    @apply px-5 py-3 bg-primary text-[#FFF8E9] rounded-full font-funnel-sans text-sm leading-lg border border-[#DDCBBA];
+  }
+
+  .sort-order {
+    @apply font-funnel-sans text-primary text-sm leading-lg cursor-pointer hover:underline;
+  }
+
+  /* Explore Categories */
+  .explore-categories {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-white;
+  }
+
+  .explore-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-[18px] font-semibold uppercase;
+  }
+
+  .explore-heading {
+    @apply font-lora text-primary text-4xl md:text-5xl lg:text-[58px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .related-categories {
+    @apply flex flex-col md:flex-row items-start gap-9 w-full;
+  }
+
+  .journal-category-card {
+    @apply flex flex-col items-start gap-4.5 p-6 border border-[#DDCBBA] rounded-token-md flex-1 no-underline hover:border-primary transition-colors;
+  }
+
+  .category-card-heading {
+    @apply font-lora text-primary text-2xl lg:text-[32px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .category-card-description {
+    @apply font-funnel-sans text-[#796157] text-base leading-7;
+  }
+
+  .category-count-action {
+    @apply font-funnel-sans text-primary text-sm leading-lg hover:underline;
+  }
+}

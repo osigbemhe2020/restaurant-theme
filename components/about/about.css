@@ -1,0 +1,133 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  /* Introduction Hero */
+  .about-intro {
+    @apply flex flex-col items-start px-6 py-12 md:px-12 md:py-16 lg:px-3xl lg:py-4xl gap-6 md:gap-8 lg:gap-10 bg-background;
+  }
+  .about-intro-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-xs font-semibold uppercase tracking-wider;
+  }
+  .about-intro-heading {
+    @apply font-lora text-primary text-5xl md:text-8xl lg:text-11xl leading-[1.05] font-bold tracking-[-0.04em];
+  }
+  .about-intro-lead {
+    @apply font-funnel-sans text-text-secondary text-base md:text-lg leading-7 max-w-[720px];
+  }
+
+  /* Our Beginnings */
+  .about-beginnings {
+    @apply flex flex-col items-start px-6 py-12 md:px-12 md:py-16 lg:px-3xl lg:py-4xl gap-8 lg:gap-10 bg-background;
+  }
+  .about-beginnings-visual {
+    @apply relative w-full h-[280px] sm:h-[380px] md:h-[460px] lg:h-[520px] overflow-hidden rounded-token-md;
+  }
+  .about-beginnings-story {
+    @apply flex flex-col lg:flex-row items-start gap-8 lg:gap-[90px] w-full;
+  }
+  .about-beginnings-heading {
+    @apply font-lora text-primary text-4xl md:text-7xl lg:text-10xl leading-[1.05] font-bold tracking-[-0.04em] flex-1;
+  }
+  .about-beginnings-copy {
+    @apply flex flex-col items-start gap-5 lg:gap-[22px] flex-1;
+  }
+  .about-beginnings-text {
+    @apply font-funnel-sans text-text-secondary text-base leading-7;
+  }
+  .about-beginnings-signature {
+    @apply font-gabarito text-primary text-xl md:text-2xl leading-2xl font-semibold tracking-[-0.003em] pt-2;
+  }
+
+  /* Food Philosophy */
+  .about-philosophy {
+    @apply flex flex-col items-start px-6 py-12 md:px-12 md:py-16 lg:px-3xl lg:py-4xl gap-8 lg:gap-10 bg-surface;
+  }
+  .about-philosophy-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-xs font-semibold uppercase tracking-wider;
+  }
+  .about-philosophy-split {
+    @apply flex flex-col lg:flex-row items-center lg:items-start gap-10 lg:gap-16 w-full;
+  }
+  .about-philosophy-principles {
+    @apply flex flex-col items-start gap-5 lg:gap-[22px] flex-1 w-full;
+  }
+  .about-philosophy-heading {
+    @apply font-lora text-primary text-4xl md:text-7xl lg:text-9xl leading-[1.05] font-bold tracking-[-0.04em] whitespace-pre-line;
+  }
+  .about-principle-item {
+    @apply flex items-start gap-6 md:gap-12 p-3 md:p-5 w-full;
+  }
+  .about-principle-number {
+    @apply font-gabarito text-primary text-xl md:text-2xl leading-2xl font-semibold tracking-[-0.003em] flex-shrink-0 pt-0.5;
+  }
+  .about-principle-content {
+    @apply flex flex-col items-start gap-2 flex-1;
+  }
+  .about-principle-title {
+    @apply font-gabarito text-primary text-xl md:text-2xl leading-2xl font-semibold tracking-[-0.003em];
+  }
+  .about-principle-desc {
+    @apply font-funnel-sans text-text-secondary text-base leading-7;
+  }
+  .about-philosophy-image-wrap {
+    @apply relative w-[280px] h-[280px] sm:w-[360px] sm:h-[360px] md:w-[440px] md:h-[440px] lg:w-[540px] lg:h-[540px] rounded-full overflow-hidden flex-shrink-0 self-center lg:self-start;
+  }
+
+  /* Meet the Team */
+  .about-team {
+    @apply flex flex-col items-start px-6 py-12 md:px-12 md:py-16 lg:px-3xl lg:py-4xl gap-8 lg:gap-10 bg-background;
+  }
+  .about-team-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-xs font-semibold uppercase tracking-wider;
+  }
+  .about-team-heading {
+    @apply font-lora text-primary text-4xl md:text-7xl lg:text-10xl leading-[1.05] font-bold tracking-[-0.04em];
+  }
+  .about-team-grid {
+    @apply grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-8 w-full;
+  }
+  .about-team-card {
+    @apply flex flex-col md:flex-row lg:flex-col items-start gap-4 md:gap-6 lg:gap-4 w-full;
+  }
+  .about-team-image-wrap {
+    @apply relative w-full md:w-[260px] lg:w-full h-[280px] md:h-[240px] lg:h-[320px] overflow-hidden rounded-token-md flex-shrink-0;
+  }
+  .about-team-info {
+    @apply flex flex-col items-start gap-2 md:gap-3 flex-1;
+  }
+  .about-team-name {
+    @apply font-lora text-primary text-2xl md:text-3xl lg:text-5xl leading-tight font-bold tracking-[-0.04em];
+  }
+  .about-team-role {
+    @apply font-funnel-sans text-primary text-sm leading-lg font-medium;
+  }
+  .about-team-bio {
+    @apply font-funnel-sans text-text-secondary text-sm leading-lg;
+  }
+
+  /* Catering & Gatherings */
+  .about-catering {
+    @apply flex flex-col items-start px-6 py-12 md:px-12 md:py-16 lg:px-3xl lg:py-4xl gap-8 lg:gap-10 bg-accent;
+  }
+  .about-catering-split {
+    @apply flex flex-col lg:flex-row items-center gap-8 lg:gap-16 w-full;
+  }
+  .about-catering-visual {
+    @apply relative w-full lg:w-[570px] h-[280px] sm:h-[340px] md:h-[400px] lg:h-[440px] overflow-hidden rounded-token-md flex-shrink-0;
+  }
+  .about-catering-copy {
+    @apply flex flex-col items-start gap-5 lg:gap-6 flex-1;
+  }
+  .about-catering-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-xs font-semibold uppercase tracking-wider;
+  }
+  .about-catering-heading {
+    @apply font-lora text-primary text-4xl md:text-7xl lg:text-9xl leading-[1.05] font-bold tracking-[-0.04em];
+  }
+  .about-catering-desc {
+    @apply font-funnel-sans text-text-secondary text-base leading-7;
+  }
+  .about-catering-btn {
+    @apply inline-flex justify-center items-center gap-2.5 px-6 py-3.5 bg-primary rounded-full text-background text-base font-medium leading-6 hover:opacity-90 transition-opacity mt-2;
+  }
+}

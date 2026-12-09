@@ -1,0 +1,136 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  @media (max-width: 767px) {
+    .landing-announcement {
+      @apply px-md py-2;
+    }
+
+    .landing-announcement-text {
+      @apply text-xs;
+    }
+
+    .landing-navigation,
+    .landing-hero,
+    .landing-about,
+    .landing-featured-menu,
+    .landing-services,
+    .landing-trust,
+    .landing-conversion,
+    .landing-journal,
+    .landing-contact,
+    .landing-footer {
+      @apply px-md;
+    }
+
+    .landing-navigation {
+      @apply h-16;
+    }
+
+    .landing-logo {
+      @apply text-2xl leading-7;
+    }
+
+    .landing-hero {
+      @apply gap-lg py-8;
+    }
+
+    .landing-hero-editorial,
+    .landing-story-split,
+    .landing-section-heading,
+    .landing-trust-heading,
+    .landing-testimonial,
+    .landing-visit-split,
+    .landing-footer-content,
+    .landing-legal {
+      @apply flex-col items-start gap-lg;
+    }
+
+    .landing-hero-headline,
+    .landing-hero-introduction,
+    .landing-story-image,
+    .landing-trust-title,
+    .landing-benefits,
+    .landing-visit-information,
+    .landing-contact-form,
+    .landing-brand-information {
+      @apply w-full;
+    }
+
+    .landing-heading {
+      @apply text-5xl leading-[0.98];
+    }
+
+    .landing-heading-lg,
+    .landing-heading-md {
+      @apply text-4xl leading-[1.02];
+    }
+
+    .landing-heading-sm {
+      @apply text-3xl leading-tight;
+    }
+
+    .landing-heading-conversion {
+      @apply text-4xl leading-[1.02];
+    }
+
+    .landing-hero-introduction {
+      @apply gap-md;
+    }
+
+    .landing-hero-visual {
+      @apply h-[230px];
+    }
+
+    .landing-kitchen-seal {
+      @apply right-3 bottom-3 h-20 w-20 gap-0;
+    }
+
+    .landing-kitchen-seal-text {
+      @apply text-xs leading-4;
+    }
+
+    .landing-hero-caption {
+      @apply flex-col gap-1;
+    }
+
+    .landing-about,
+    .landing-featured-menu,
+    .landing-services,
+    .landing-trust,
+    .landing-conversion,
+    .landing-journal,
+    .landing-contact {
+      @apply gap-lg py-10;
+    }
+
+    .landing-story-split {
+      @apply gap-lg;
+    }
+
+    .landing-story-image {
+      @apply h-[220px];
+    }
+
+    .landing-story-image img {
+      border-radius: 9999px;
+    }
+
+    .landing-story-copy {
+      @apply gap-md;
+    }
+
+    .landing-section-heading {
+      @apply items-stretch;
+    }
+
+    .landing-section-heading-block {
+      @apply gap-3;
+    }
+
+    .landing-section-heading > button,
+    .landing-service-card > button {
+      @apply w-full;
+    }
+  }
+}

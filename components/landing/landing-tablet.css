@@ -1,0 +1,133 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .landing-mobile-menu {
+    @apply hidden;
+  }
+
+  .landing-navigation-links {
+    @apply flex items-start gap-[26px];
+  }
+
+  .landing-desktop-actions,
+  .landing-mobile-actions {
+    @apply flex items-center gap-5;
+  }
+
+  @media (max-width: 1023px) {
+    .landing-navigation,
+    .landing-hero,
+    .landing-about,
+    .landing-featured-menu,
+    .landing-services,
+    .landing-trust,
+    .landing-conversion,
+    .landing-journal,
+    .landing-contact,
+    .landing-footer {
+      @apply px-2xl;
+    }
+
+    .landing-hero-editorial,
+    .landing-story-split,
+    .landing-trust-heading,
+    .landing-testimonial,
+    .landing-visit-split {
+      @apply gap-xl;
+    }
+
+    .landing-heading {
+      @apply text-10xl leading-10xl;
+    }
+
+    .landing-heading-lg,
+    .landing-heading-md {
+      @apply text-8xl leading-9xl;
+    }
+
+    .landing-heading-conversion {
+      @apply text-10xl leading-10xl;
+    }
+
+    .landing-hero-introduction,
+    .landing-story-image,
+    .landing-trust-title,
+    .landing-brand-information,
+    .landing-contact-form {
+      @apply w-1/2;
+    }
+
+    .landing-story-image {
+      @apply h-[420px];
+    }
+
+    .landing-product-grid,
+    .landing-journal-grid {
+      @apply grid-cols-2 gap-xl;
+    }
+
+    .landing-service-cards {
+      @apply grid grid-cols-2;
+    }
+
+    .landing-service-card:last-child {
+      @apply col-span-2;
+    }
+
+
+    .landing-visit-information {
+      @apply min-w-0;
+    }
+
+    .landing-contact-form {
+      @apply flex-shrink;
+    }
+
+    .landing-footer-content {
+      @apply flex-wrap gap-xl;
+    }
+
+    .landing-brand-information {
+      @apply w-full;
+    }
+
+    .landing-footer-navigation {
+      @apply min-w-[28%];
+    }
+  }
+
+  @media (max-width: 900px) {
+    .landing-navigation { @apply relative h-20 px-lg; }
+    .landing-desktop-links, .landing-desktop-actions { display: none; }
+    .landing-mobile-menu { display: block; }
+    .landing-mobile-menu summary { @apply flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-full border border-primary; }
+    .landing-mobile-menu summary::-webkit-details-marker { display: none; }
+    .landing-menu-icon, .landing-menu-icon::before, .landing-menu-icon::after { @apply block h-0.5 w-5 bg-primary; }
+    .landing-menu-icon { @apply relative; }
+    .landing-menu-icon::before, .landing-menu-icon::after { content: ''; @apply absolute left-0; }
+    .landing-menu-icon::before { @apply -top-1.5; }
+    .landing-menu-icon::after { @apply top-1.5; }
+    .landing-mobile-menu-close { @apply hidden; }
+    .landing-mobile-menu-panel { @apply fixed inset-0 z-[100] min-h-screen flex-col overflow-y-auto bg-primary px-md pt-6 pb-8 text-background md:px-2xl; display: none; }
+    .landing-mobile-menu[open] .landing-mobile-menu-panel { display: flex; }
+    .landing-mobile-menu[open] > summary { @apply fixed top-5 right-md z-[110] flex h-11 w-11 items-center justify-center border-0 bg-transparent text-background md:right-2xl; }
+    .landing-mobile-menu[open] .landing-menu-icon { @apply hidden; }
+    .landing-mobile-menu[open] .landing-mobile-menu-close { @apply block font-sans text-4xl leading-none font-light; }
+    .landing-mobile-menu-header { @apply flex min-h-8 items-center pr-14; }
+    .landing-mobile-menu-header span { @apply font-gabarito text-background text-2xl leading-8 font-extrabold tracking-[-0.05em] md:text-3xl; }
+    .landing-mobile-menu-state { @apply mt-8 font-gabarito text-accent text-xs leading-5 md:mt-10 md:text-sm; }
+    .landing-expanded-links { @apply mt-8 flex flex-col md:mt-12; }
+    .landing-expanded-link { @apply flex items-center justify-between border-b border-white/30 py-3 font-lora text-background text-[clamp(30px,4.6vw,58px)] leading-[1.2] tracking-[-0.04em] no-underline md:py-4; }
+    .landing-expanded-link span { @apply font-sans text-accent text-2xl md:text-3xl; }
+    .landing-expanded-categories { @apply mt-6 flex flex-wrap justify-between gap-x-4 gap-y-3; }
+    .landing-expanded-categories a { @apply font-gabarito text-accent text-sm no-underline md:text-base; }
+    .landing-expanded-order { @apply mt-7 flex min-h-14 items-center justify-center rounded-full bg-accent px-5 text-center text-primary text-base no-underline md:mt-8 md:min-h-[68px] md:text-xl; }
+    .landing-expanded-bag { @apply mt-6 text-background text-sm no-underline md:mt-8 md:text-base; }
+    .landing-expanded-contact { @apply mt-auto flex flex-col gap-4 border-t border-white/20 pt-7 text-background text-xs leading-5 md:mt-9 md:text-sm md:leading-6; }
+    .landing-expanded-contact > div { @apply flex flex-wrap gap-4 text-accent; }
+    .landing-expanded-contact a { @apply text-inherit no-underline hover:underline; }
+    .landing-expanded-contact > div a { @apply text-accent; }
+    .landing-mobile-menu[open] .landing-mobile-menu-panel { overscroll-behavior: contain; }
+    .landing-mobile-menu summary:focus-visible, .landing-mobile-menu-panel a:focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
+  }
+}

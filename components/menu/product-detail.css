@@ -1,0 +1,166 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  /* Product Detail Section */
+  .product-detail {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-[#FFF8E9];
+  }
+
+  .product-breadcrumb {
+    @apply font-funnel-sans text-[#796157] text-sm leading-lg;
+  }
+
+  .product-split {
+    @apply flex flex-col lg:flex-row items-start gap-10 lg:gap-16 w-full;
+  }
+
+  /* Image Gallery */
+  .image-gallery {
+    @apply flex flex-col items-start gap-5 w-full lg:w-[630px];
+  }
+
+  .main-image {
+    @apply relative w-full h-[400px] sm:h-[500px] lg:h-[590px] rounded-[140px] lg:rounded-[230px] overflow-hidden;
+  }
+
+  .gallery-thumbnails {
+    @apply flex items-center gap-4 w-full h-[120px] sm:h-[150px];
+  }
+
+  .thumbnail {
+    @apply relative flex-1 h-full overflow-hidden rounded-token-lg;
+  }
+
+  /* Product Information */
+  .product-information {
+    @apply flex flex-col items-start gap-6 w-full lg:w-[618px];
+  }
+
+  .product-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-[18px] font-semibold uppercase;
+  }
+
+  .product-heading {
+    @apply font-lora text-primary text-5xl lg:text-[76px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .price-stock {
+    @apply flex justify-between items-center w-full;
+  }
+
+  .base-price {
+    @apply font-gabarito text-primary text-3xl lg:text-[40px] leading-[48px] font-semibold tracking-[-1.2px];
+  }
+
+  .availability {
+    @apply font-funnel-sans text-[#51633D] text-sm leading-lg;
+  }
+
+  .product-description {
+    @apply font-funnel-sans text-[#796157] text-base leading-7;
+  }
+
+  .divider {
+    @apply w-full h-px bg-[#DDCBBA];
+  }
+
+  .option-label {
+    @apply font-funnel-sans text-text-primary text-sm leading-lg;
+  }
+
+  .category-navigation {
+    @apply flex items-center gap-2.5 flex-wrap;
+  }
+
+  .category-chip {
+    @apply px-5 py-3 bg-[#FFF8E9] text-text-primary rounded-full font-funnel-sans text-sm leading-lg border border-[#DDCBBA];
+  }
+
+  .category-chip-active {
+    @apply px-5 py-3 bg-primary text-[#FFF8E9] rounded-full font-funnel-sans text-sm leading-lg border border-[#DDCBBA];
+  }
+
+  .option-description {
+    @apply font-funnel-sans text-[#796157] text-sm leading-lg;
+  }
+
+  /* Form Field */
+  .form-field {
+    @apply flex flex-col items-start gap-2.5 w-full;
+  }
+
+  .field-label {
+    @apply font-funnel-sans text-text-primary text-sm leading-lg;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-4 bg-white border border-[#DDCBBA] rounded-token-md font-funnel-sans text-sm text-[#796157] placeholder:text-[#796157] focus:outline-none focus:border-primary;
+  }
+
+  /* Quantity and Order */
+  .quantity-order {
+    @apply flex items-center gap-5 w-full;
+  }
+
+  .quantity-selector {
+    @apply flex justify-between items-center px-4 py-4 border border-[#DDCBBA] rounded-full w-[138px];
+  }
+
+  .quantity-btn {
+    @apply font-inter text-primary text-xs leading-[15px] cursor-pointer;
+  }
+
+  .quantity {
+    @apply font-inter text-text-primary text-xs leading-[15px];
+  }
+
+  .primary-action {
+    @apply flex-1 py-3 px-5 bg-primary text-[#FFF8E9] rounded-full font-funnel-sans text-base font-normal leading-6 text-center hover:opacity-90 transition-opacity;
+  }
+
+  .delivery-note {
+    @apply font-funnel-sans text-[#796157] text-sm leading-lg;
+  }
+
+  /* Product Details Section */
+  .product-details {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-white;
+  }
+
+  .details-heading {
+    @apply font-lora text-primary text-4xl lg:text-[52px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .details-columns {
+    @apply flex flex-col md:flex-row items-start gap-10 md:gap-15 w-full;
+  }
+
+  .detail-block {
+    @apply flex flex-col items-start gap-4.5 flex-1;
+  }
+
+  .detail-heading {
+    @apply font-lora text-primary text-2xl lg:text-[30px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .detail-description {
+    @apply font-funnel-sans text-[#796157] text-base leading-7;
+  }
+
+  /* Related Products Section */
+  .related-products {
+    @apply flex flex-col items-start px-6 py-12 md:px-10 md:py-16 lg:px-16 lg:py-20 gap-10 bg-[#FFF8E9];
+  }
+
+  .related-eyebrow {
+    @apply font-funnel-sans text-primary text-sm leading-[18px] font-semibold uppercase;
+  }
+
+  .related-heading {
+    @apply font-lora text-primary text-4xl lg:text-[58px] leading-[102%] font-bold tracking-[-0.04em];
+  }
+
+  .product-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full;
+  }
+}
