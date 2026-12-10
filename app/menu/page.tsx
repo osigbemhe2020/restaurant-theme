@@ -9,7 +9,6 @@ import MenuAllergenSection from '@/components/menu/MenuAllergenSection';
 import MenuConversionSection from '@/components/menu/MenuConversionSection';
 import { menuData, menuCategories } from '@/data/menu';
 import { aboutData } from '@/data/about';
-import '@/components/menu/menu.css';
 import { Reveal } from '@/components/animate/reveal';
 
 export default function MenuPage() {
@@ -40,10 +39,10 @@ export default function MenuPage() {
   });
 
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="app-route-page">
       <Header data={menuData.header} />
-      <main className="flex flex-col flex-1">
-        <Reveal className="w-full" distance={12}>
+      <main className="app-route-main">
+        <Reveal className="app-reveal-full" distance={12}>
           <MenuHeroSection
             categoryInfo={currentCategoryInfo}
             onResetCategory={() => {

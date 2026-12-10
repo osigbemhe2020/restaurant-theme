@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { landingData } from '@/data/landing.data';
 import { useCartStore } from '@/store/useCartStore';
-import { HOVER } from '@/components/animate/motion';
+
 import { RevealGroup, RevealItem } from '@/components/animate/reveal';
 import Link from 'next/link';
 
@@ -35,7 +35,7 @@ function ProductGrid() {
   return (
     <RevealGroup className="landing-product-grid" gap={0.07}>
       {landingData.featuredMenu.products.map((product) => (
-        <RevealItem key={product.id} className="h-full" distance={14}>
+        <RevealItem key={product.id} className="landing-reveal-full" distance={14}>
           <ProductCard product={product} />
         </RevealItem>
       ))}
@@ -62,15 +62,15 @@ function ProductCard({ product }: { product: Product }) {
   return (
     <div className={`landing-product-card group`}>
       <div className="landing-product-image">
-        <Image src={product.image} alt={product.name} fill className={`object-cover ${HOVER.imageZoom}`} />
+        <Image src={product.image} alt={product.name} fill className="landing-image-zoom" />
         <div
           className="landing-product-overlay"
           style={{ background: 'linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(35, 18, 11, 0.701961) 100%)' }}
         >
-          <div className="flex justify-between items-end gap-5">
-            <div className="flex flex-col items-start gap-2.5">
+          <div className="landing-product-overlay-copy">
+            <div className="landing-product-overlay-title">
               <h3 className="landing-product-name">{product.name}</h3>
-              <p className="text-background text-base leading-7">{product.description}</p>
+              <p className="landing-product-description">{product.description}</p>
             </div>
           </div>
         </div>
@@ -79,9 +79,9 @@ function ProductCard({ product }: { product: Product }) {
         <p className="landing-price">{product.price}</p>
         <p className="landing-availability">{landingData.featuredMenu.availabilityLabel}</p>
       </div>
-      <p className="landing-body-small min-h-[66px]">{product.description}</p>
+      <p className="landing-body-small landing-product-description-truncated">{product.description}</p>
       <p className="landing-dietary">{product.dietary}</p>
-      <button className="landing-button-primary w-full" onClick={handleAdd}>
+      <button className="landing-button-primary landing-product-button" onClick={handleAdd}>
         {landingData.featuredMenu.addToCartLabel}
       </button>
     </div>

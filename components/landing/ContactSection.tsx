@@ -25,7 +25,7 @@ function VisitInformation() {
 
   return (
     <div className="landing-visit-information">
-      <p className="text-primary text-sm leading-md font-semibold">{contact.eyebrow}</p>
+      <p className="landing-contact-eyebrow">{contact.eyebrow}</p>
       <h2 className="landing-heading-md">
         {contact.headingLines.map((line, index) => (
           <span key={line}>
@@ -35,19 +35,19 @@ function VisitInformation() {
         ))}
       </h2>
       {contact.paragraphs.map((paragraph) => (
-        <p className="text-text-secondary text-base leading-7" key={paragraph}>
+        <p className="landing-contact-copy" key={paragraph}>
           {paragraph}
         </p>
       ))}
-      <button className="flex justify-center items-center gap-2.5 px-5 py-[11px] bg-background border border-primary rounded-full text-primary text-base leading-7">
+      <button className="landing-contact-directions">
         {contact.directionsAction}
       </button>
-      <div className="relative w-full h-[230px]">
+      <div className="landing-contact-image">
         <Image
           src={contact.image.src}
           alt={contact.image.alt}
           fill
-          className="object-cover"
+          className="landing-image-cover"
         />
       </div>
     </div>
@@ -63,10 +63,10 @@ function QuickContactForm() {
         {contact.formHeading}
       </h3>
       {contact.fields.map((field) => <FormField key={field.id} field={field} />)}
-      <button className="flex justify-center items-center gap-2.5 px-5 py-3 bg-primary rounded-full text-background text-base leading-7">
+      <button className="landing-contact-submit">
         {contact.submitAction}
       </button>
-      <p className="text-text-secondary text-sm leading-lg">
+      <p className="landing-contact-response">
         {contact.responseNote}
       </p>
     </div>
@@ -76,7 +76,7 @@ function QuickContactForm() {
 function FormField({ field }: { field: ContactField }) {
   return (
     <div className="landing-form-field">
-      <label htmlFor={field.id} className="text-text-primary text-sm leading-lg">
+      <label htmlFor={field.id} className="landing-form-label">
         {field.label}
       </label>
       {field.type === 'textarea' ? (

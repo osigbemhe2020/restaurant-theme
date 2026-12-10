@@ -7,17 +7,16 @@ import JournalArchiveSection from '@/components/blog/JournalArchiveSection';
 import NewsletterSection from '@/components/blog/NewsletterSection';
 import { blogData } from '@/data/blog';
 import { aboutData } from '@/data/about';
-import '@/components/blog/blog.css';
 
 export default function BlogPage() {
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="app-route-page">
       <Header data={blogData.header} />
-      <main className="flex flex-col flex-1">
-<Reveal className="w-full" distance={16}><BlogHeroSection hero={blogData.hero} /></Reveal>
-<Reveal className="w-full" distance={16}><FeaturedPostSection /></Reveal>
+      <main className="app-route-main">
+<Reveal className="app-reveal-full" distance={16}><BlogHeroSection hero={blogData.hero} /></Reveal>
+<Reveal className="app-reveal-full" distance={16}><FeaturedPostSection /></Reveal>
         <JournalArchiveSection />
-<Reveal className="w-full" distance={16}><NewsletterSection newsletter={blogData.newsletter} /></Reveal>
+<Reveal className="app-reveal-full" distance={16}><NewsletterSection newsletter={blogData.newsletter} /></Reveal>
       </main>
       <Footer data={aboutData.footer} />
     </div>

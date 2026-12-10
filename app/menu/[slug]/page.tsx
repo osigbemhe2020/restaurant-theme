@@ -7,7 +7,6 @@ import RelatedProductsSection from '@/components/menu/RelatedProductsSection';
 import { menuProducts } from '@/data/menu-products';
 import { menuData } from '@/data/menu';
 import { aboutData } from '@/data/about';
-import '@/components/menu/product-detail.css';
 
 export const instant = false;
 
@@ -30,9 +29,9 @@ export default async function ProductPage({ params }: ProductPageProps) {
     .slice(0, 3);
 
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="app-route-page">
       <Header data={menuData.header} />
-      <main className="flex flex-col flex-1">
+      <main className="app-route-main">
         <ProductDetailSection product={product} />
         <ProductDetailsSection />
         <RelatedProductsSection products={relatedProducts} />

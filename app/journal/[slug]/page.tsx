@@ -8,8 +8,6 @@ import ExploreCategories from '@/components/blog/ExploreCategories';
 import BlogPostPage from '@/components/blog/BlogPostPage';
 import { blogCategories, blogData, blogPosts } from '@/data/blog';
 import { aboutData } from '@/data/about';
-import '@/components/blog/blog.css';
-import '@/components/blog/blog-post.css';
 
 interface BlogSlugPageProps { params: Promise<{ slug: string }>; }
 
@@ -32,9 +30,9 @@ export default async function BlogSlugPage({ params }: BlogSlugPageProps) {
   const category = blogCategories.find((item) => item.id === slug);
   if (category) {
     const posts = blogPosts.filter((post) => post.category === category.label);
-    return <div className="flex min-h-screen flex-col bg-background">
+    return <div className="app-route-page">
       <Header data={blogData.header} />
-      <main className="flex flex-1 flex-col">
+      <main className="app-route-main">
         <BlogCategoryIntro category={category} />
         <BlogCategoryPosts category={category} posts={posts} />
         <ExploreCategories currentCategory={category.id} />

@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { landingData } from '@/data/landing.data';
-import { HOVER } from '@/components/animate/motion';
+
 import { RevealGroup, RevealItem } from '@/components/animate/reveal';
 
 type Service = typeof landingData.services.cards[number];
@@ -21,7 +21,7 @@ function ServiceCards() {
   return (
     <RevealGroup className="landing-service-cards" gap={0.08}>
       {landingData.services.cards.map((service) => (
-        <RevealItem key={service.id} className="h-full flex-1" distance={14}>
+        <RevealItem key={service.id} className="landing-reveal-full-flex" distance={14}>
           <ServiceCard service={service} />
         </RevealItem>
       ))}
@@ -37,7 +37,7 @@ function ServiceCard({ service }: { service: Service }) {
           src={service.image}
           alt={service.title}
           fill
-          className={`object-cover ${HOVER.imageZoom}`}
+          className="landing-image-zoom"
         />
       </div>
       <h3 className="landing-heading-sm">
@@ -46,7 +46,7 @@ function ServiceCard({ service }: { service: Service }) {
       <p className="landing-body-small">
         {service.description}
       </p>
-      <p className="text-primary text-sm leading-lg">{service.price}</p>
+      <p className="landing-service-price">{service.price}</p>
       <button className="landing-button-secondary">
         {landingData.services.action}
       </button>

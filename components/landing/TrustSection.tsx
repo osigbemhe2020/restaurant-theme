@@ -39,7 +39,7 @@ function Benefits() {
   return (
     <RevealGroup className="landing-benefits" gap={0.08}>
       {landingData.trust.benefits.map((benefit) => (
-        <RevealItem key={benefit.id} className="w-full" distance={12}>
+        <RevealItem key={benefit.id} className="landing-reveal-full-width" distance={12}>
           <EditorialBenefit benefit={benefit} />
         </RevealItem>
       ))}
@@ -53,7 +53,7 @@ function EditorialBenefit({ benefit }: { benefit: Benefit }) {
       <p className="landing-benefit-number">
         {benefit.number}
       </p>
-      <div className="flex flex-col items-start gap-2.5 flex-1">
+      <div className="landing-benefit-copy">
         <h3 className="landing-benefit-title">
           {benefit.title}
         </h3>
@@ -86,12 +86,12 @@ function GuestTestimonial() {
   return (
     <div className="landing-testimonial">
       <div className="landing-testimonial-image">
-        <Image src={testimonial.image.src} alt={testimonial.image.alt} fill className="rounded-[120px] object-cover" />
+        <Image src={testimonial.image.src} alt={testimonial.image.alt} fill className="landing-testimonial-photo landing-image-cover" />
       </div>
       <div className="landing-testimonial-copy">
         <p className="landing-eyebrow">{testimonial.eyebrow}</p>
         <h3 className="landing-heading-sm">{testimonial.quote}</h3>
-        <p className="text-text-primary text-base leading-7">
+        <p className="landing-testimonial-author">
           {testimonial.author} • {testimonial.descriptor}
         </p>
       </div>

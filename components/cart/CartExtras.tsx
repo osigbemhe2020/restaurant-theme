@@ -17,7 +17,7 @@ export default function CartExtras({ title = 'A little something extra?', produc
           </div>
           <div className="cart-extra-meta"><strong>{product.price}</strong><span>● Available</span></div>
           <p>{product.description}</p><small>{product.dietary}</small>
-          <Link href={`/menu/${product.id}`} className="landing-button-primary w-full">Choose options +</Link>
+          <Link href={`/menu/${product.id}`} className="landing-button-primary landing-product-button">Choose options +</Link>
         </article>)}
       </div>
     </section>

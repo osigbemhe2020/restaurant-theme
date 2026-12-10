@@ -13,17 +13,17 @@ import { Reveal } from '@/components/animate/reveal';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="app-page">
       <Header />
-      <main className="flex flex-col flex-1">
+      <main className="app-main">
         <HeroSection />
-        <Reveal className="w-full" distance={16}><AboutSection /></Reveal>
+        <Reveal className="app-reveal-full" distance={16}><AboutSection /></Reveal>
         <FeaturedMenuSection />
         <ServicesSection />
         <TrustSection />
-        <Reveal className="w-full" distance={16}><ConversionSection /></Reveal>
+        <Reveal className="app-reveal-full" distance={16}><ConversionSection /></Reveal>
         <JournalSection />
-        <Reveal className="w-full" distance={16}><ContactSection /></Reveal>
+        <Reveal className="app-reveal-full" distance={16}><ContactSection /></Reveal>
       </main>
       <Footer />
     </div>

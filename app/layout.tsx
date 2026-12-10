@@ -1,13 +1,8 @@
 import type { Metadata } from "next";
 import { Inter, Lora, Gabarito } from "next/font/google";
 import { landingData } from "@/data/landing.data";
-import "./globals.css";
+import "./style.css";
 import { MotionProvider } from "@/components/animate/reveal";
-import "../components/landing/landing.css";
-import "../components/landing/landing-lower.css";
-import "../components/landing/landing-tablet.css";
-import "../components/landing/landing-mobile.css";
-import "../components/landing/landing-mobile-sections.css";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -36,9 +31,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${lora.variable} ${gabarito.variable} h-full antialiased`}
+      className={`${inter.variable} ${lora.variable} ${gabarito.variable} app-html`}
     >
-      <body className="min-h-full flex flex-col"><MotionProvider>{children}</MotionProvider></body>
+      <body className="app-body"><MotionProvider>{children}</MotionProvider></body>
     </html>
   );
 }

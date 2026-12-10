@@ -22,7 +22,7 @@ export default function CateringSection({ data }: CateringSectionProps) {
             alt={catering.image.alt}
             fill
             sizes="(max-width: 1024px) 100vw, 570px"
-            className="object-cover"
+            className="site-image-cover"
           />
         </div>
 

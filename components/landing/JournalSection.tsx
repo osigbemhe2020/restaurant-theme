@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { landingData } from '@/data/landing.data';
-import { HOVER } from '@/components/animate/motion';
+
 import { RevealGroup, RevealItem } from '@/components/animate/reveal';
 
 type Post = typeof landingData.journal.posts[number];
@@ -34,7 +34,7 @@ function JournalGrid() {
   return (
     <RevealGroup className="landing-journal-grid" gap={0.08}>
       {landingData.journal.posts.map((post) => (
-        <RevealItem key={post.id} className="h-full" distance={14}>
+        <RevealItem key={post.id} className="landing-reveal-full" distance={14}>
           <PostCard post={post} />
         </RevealItem>
       ))}
@@ -50,22 +50,22 @@ function PostCard({ post }: { post: Post }) {
           src={post.image}
           alt={post.title}
           fill
-          className={`object-cover ${HOVER.imageZoom}`}
+          className="landing-image-zoom"
         />
       </div>
       <p className="landing-eyebrow">
         {post.category}
       </p>
-      <h3 className="landing-heading-sm min-h-[72px]">
+      <h3 className="landing-heading-sm landing-post-heading">
         {post.title}
       </h3>
-      <p className="landing-body-small min-h-[66px]">
+      <p className="landing-body-small landing-post-description">
         {post.description}
       </p>
       <p className="landing-post-meta">
         {post.author} • {post.date}
       </p>
-      <button className="text-primary text-base leading-7">
+      <button className="landing-post-action">
         {landingData.journal.readAction}
       </button>
     </article>

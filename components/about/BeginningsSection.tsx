@@ -17,7 +17,7 @@ export default function BeginningsSection({ data }: BeginningsSectionProps) {
           fill
           priority
           sizes="(max-width: 1024px) 100vw, 1312px"
-          className="object-cover"
+          className="site-image-cover"
         />
       </div>
 

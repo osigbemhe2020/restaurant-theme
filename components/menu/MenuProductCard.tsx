@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { HOVER } from '@/components/animate/motion';
+
 import { Reveal } from '@/components/animate/reveal';
 
 export interface ProductItem {
@@ -25,7 +25,7 @@ export default function MenuProductCard({ product }: MenuProductCardProps) {
   const isLimited = product.availabilityType === 'limited';
 
   return (
-    <Reveal className="w-full" distance={14}>
+    <Reveal className="app-reveal-full" distance={14}>
     <Link href={`/menu/${product.id}`} className="menu-card-link group">
       <article className="menu-card">
         <div className="menu-card-visual">
@@ -34,7 +34,7 @@ export default function MenuProductCard({ product }: MenuProductCardProps) {
             alt={product.name}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 353px"
-            className={`object-cover ${HOVER.imageZoom}`}
+            className="site-image-zoom"
           />
           <div className="menu-card-overlay">
             <span className="menu-card-category">{product.category}</span>

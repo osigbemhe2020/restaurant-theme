@@ -6,16 +6,15 @@ import GalleryCollectionSection from '@/components/gallery/GalleryCollectionSect
 import GalleryConversionSection from '@/components/gallery/GalleryConversionSection';
 import { galleryData } from '@/data/gallery';
 import { aboutData } from '@/data/about';
-import '@/components/gallery/gallery.css';
 
 export default function GalleryPage() {
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="app-route-page">
       <Header data={galleryData.header} />
-      <main className="flex flex-col flex-1">
-<Reveal className="w-full" distance={16}><GalleryHeroSection hero={galleryData.hero} /></Reveal>
+      <main className="app-route-main">
+<Reveal className="app-reveal-full" distance={16}><GalleryHeroSection hero={galleryData.hero} /></Reveal>
         <GalleryCollectionSection />
-<Reveal className="w-full" distance={16}><GalleryConversionSection conversion={galleryData.conversion} /></Reveal>
+<Reveal className="app-reveal-full" distance={16}><GalleryConversionSection conversion={galleryData.conversion} /></Reveal>
       </main>
       <Footer data={aboutData.footer} />
     </div>

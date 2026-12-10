@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { HOVER } from '@/components/animate/motion';
+
 import { Reveal } from '@/components/animate/reveal';
 
 interface TeamMemberCardProps {
@@ -17,7 +17,7 @@ interface TeamMemberCardProps {
 
 export default function TeamMemberCard({ member }: TeamMemberCardProps) {
   return (
-    <Reveal className="h-full" distance={14}>
+    <Reveal className="app-reveal-full-height" distance={14}>
     <article className={`about-team-card group`}>
       <div className="about-team-image-wrap">
         <Image
@@ -25,7 +25,7 @@ export default function TeamMemberCard({ member }: TeamMemberCardProps) {
           alt={member.image.alt}
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1024px) 260px, 416px"
-          className={`object-cover ${HOVER.imageZoom}`}
+          className="site-image-zoom"
         />
       </div>
 

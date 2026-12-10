@@ -30,7 +30,7 @@ export default function PhilosophySection({ data }: PhilosophySectionProps) {
             alt={philosophy.image.alt}
             fill
             sizes="(max-width: 1024px) 360px, 540px"
-            className="object-cover"
+            className="site-image-cover"
           />
         </div>
       </div>

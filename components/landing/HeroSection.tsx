@@ -27,7 +27,7 @@ function HeroHeadline() {
       <p className="landing-eyebrow m-fade-up" style={{ "--delay": "80ms" } as CSSProperties}>{landingData.hero.eyebrow}</p>
       <h1 className="landing-heading">
         {landingData.hero.headingLines.map((line, index) => (
-          <span key={line} className="block overflow-hidden pb-1">
+          <span key={line} className="landing-hero-line">
             <span className="m-line" style={{ "--i": index } as CSSProperties}>{line}</span>
           </span>
         ))}
@@ -40,7 +40,7 @@ function HeroIntroduction() {
   return (
     <div className="landing-hero-introduction m-fade-up" style={{ "--delay": "220ms" } as CSSProperties}>
       <p className="landing-body">{landingData.hero.description}</p>
-      <div className="flex items-start gap-lg">
+      <div className="landing-hero-actions">
         <a href={landingData.hero.actions[0].href} className="landing-button-primary">
           {landingData.hero.actions[0].label}
         </a>
@@ -59,7 +59,7 @@ function HeroVisual() {
         src={landingData.hero.image.src}
         alt={landingData.hero.image.alt}
         fill
-        className="rounded-token-xl object-cover"
+        className="landing-hero-image landing-image-cover"
         priority
       />
       <KitchenSeal />
@@ -72,7 +72,7 @@ function KitchenSeal() {
     <div className="landing-kitchen-seal m-fade-up" style={{ "--delay": "450ms" } as CSSProperties}>
       <div className="landing-kitchen-seal-text">
         {landingData.hero.sealLines.map((line, index) => (
-          <span key={line} className="block overflow-hidden pb-1">
+          <span key={line} className="landing-kitchen-seal-line">
             <span className="m-line" style={{ "--i": index } as CSSProperties}>{line}</span>
           </span>
         ))}
@@ -85,7 +85,7 @@ function HeroCaption() {
   return (
     <div className="landing-hero-caption">
       <p className="landing-caption">{landingData.hero.caption}</p>
-      <p className="landing-caption text-primary">{landingData.hero.location}</p>
+      <p className="landing-caption landing-hero-location">{landingData.hero.location}</p>
     </div>
   );
 }

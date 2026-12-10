@@ -56,7 +56,7 @@ export default function ProductDetailSection({ product }: ProductDetailSectionPr
               fill
               priority
               sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 630px"
-              className="object-cover"
+              className="site-image-cover"
             />
           </div>
           <div className="gallery-thumbnails">
@@ -67,7 +67,7 @@ export default function ProductDetailSection({ product }: ProductDetailSectionPr
                   alt={`${product.name} view ${i}`}
                   fill
                   sizes="(max-width: 768px) 33vw, 199px"
-                  className="object-cover"
+                  className="site-image-cover"
                 />
               </div>
             ))}

@@ -69,22 +69,3 @@ export const stagger = (
   show: { transition: { staggerChildren, delayChildren } },
 });
 
-/* ------------------------------------------------------------------ */
-/* HOVER PRESETS (Tailwind class strings; keep this file in Tailwind's */
-/* content paths so the classes are detected).                         */
-/* ------------------------------------------------------------------ */
-
-export const HOVER = {
-  // Informational cards: border warms up, no lift
-  border:
-    "transition-colors duration-300 hover:border-[#C9870A]/50 motion-reduce:transition-none",
-  // Put on an image inside an `overflow-hidden group` wrapper
-  imageZoom:
-    "transition-transform duration-700 ease-out group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100",
-  // Put on an icon circle inside a `group`
-  iconPop:
-    "transition-transform duration-300 group-hover:scale-110 motion-reduce:transition-none motion-reduce:group-hover:scale-100",
-  // Arrow in "Learn more →": wrap the arrow in an inline-block span
-  arrowNudge:
-    "inline-block transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0",
-} as const;

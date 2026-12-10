@@ -26,7 +26,7 @@ function StoryImage() {
         src={landingData.about.image.src}
         alt={landingData.about.image.alt}
         fill
-        className="rounded-[260px] object-cover"
+        className="landing-image-cover"
       />
     </div>
   );

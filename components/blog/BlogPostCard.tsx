@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { BlogPost } from '@/data/blog';
-import { HOVER } from '@/components/animate/motion';
+
 import { Reveal } from '@/components/animate/reveal';
 
 interface BlogPostCardProps {
@@ -10,7 +10,7 @@ interface BlogPostCardProps {
 
 export default function BlogPostCard({ post }: BlogPostCardProps) {
   return (
-    <Reveal className="w-full" distance={14}>
+    <Reveal className="app-reveal-full" distance={14}>
     <article className={`blog-post-card group`}>
 
       <div className="post-image group">
@@ -19,7 +19,7 @@ export default function BlogPostCard({ post }: BlogPostCardProps) {
           alt={post.title}
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 400px"
-          className={`object-cover ${HOVER.imageZoom}`}
+          className="site-image-zoom"
         />
       </div>
       <p className="post-eyebrow">{post.category}</p>

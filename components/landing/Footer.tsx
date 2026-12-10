@@ -60,8 +60,8 @@ function BrandInformation({
   return (
     <div className="landing-brand-information">
       <div className="landing-footer-logo">{brand}</div>
-      <p className="text-background text-base leading-7">{description}</p>
-      <p className="text-background text-sm leading-lg">{socialHandles}</p>
+      <p className="landing-footer-description">{description}</p>
+      <p className="landing-footer-social">{socialHandles}</p>
     </div>
   );
 }
@@ -73,14 +73,14 @@ function FooterNavigation({
 }) {
   return (
     <div className="landing-footer-navigation">
-      <h4 className="font-gabarito text-background text-sm leading-md font-semibold">
+      <h4 className="landing-footer-heading">
         {group.title}
       </h4>
       {group.links.map((link) => (
         <a
           key={link.href + link.label}
           href={link.href}
-          className="font-gabarito text-background text-sm leading-lg"
+          className="landing-footer-link"
         >
           {link.label}
         </a>
@@ -98,15 +98,15 @@ function LegalInformation({
 }) {
   return (
     <div className="landing-legal">
-      <p className="font-gabarito text-background text-xs leading-md flex-1">
+      <p className="landing-legal-copyright">
         {copyright}
       </p>
-      <div className="flex gap-md">
+      <div className="landing-legal-links">
         {legalLinks.map((link) => (
           <a
             key={link.href + link.label}
             href={link.href}
-            className="font-gabarito text-background text-xs leading-md"
+            className="landing-legal-link"
           >
             {link.label}
           </a>

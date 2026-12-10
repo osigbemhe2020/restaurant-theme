@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import type { GalleryImage } from '@/data/gallery';
-import { HOVER } from '@/components/animate/motion';
+
 import { Reveal } from '@/components/animate/reveal';
 
 interface GalleryImageCardProps {
@@ -16,7 +16,7 @@ export default function GalleryImageCard({ image }: GalleryImageCardProps) {
           alt={image.alt}
           fill
           sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 640px"
-          className={`object-cover ${HOVER.imageZoom}`}
+          className="site-image-zoom"
         />
       </div>
       <div className="gallery-caption">

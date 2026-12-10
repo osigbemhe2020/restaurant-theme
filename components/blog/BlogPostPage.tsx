@@ -10,13 +10,13 @@ import BlogNextMeal from './BlogNextMeal';
 import { Reveal } from '@/components/animate/reveal';
 
 export default function BlogPostPage({ post }: { post: BlogPost }) {
-  return <div className="flex min-h-screen flex-col bg-background">
+  return <div className="app-route-page">
     <Header data={blogData.header} />
-    <main className="flex flex-1 flex-col">
-      <Reveal className="w-full" distance={12}><BlogPostHero post={post} /></Reveal>
-      <Reveal className="w-full" distance={16}><BlogPostArticle post={post} /></Reveal>
+    <main className="app-route-main">
+      <Reveal className="app-reveal-full" distance={12}><BlogPostHero post={post} /></Reveal>
+      <Reveal className="app-reveal-full" distance={16}><BlogPostArticle post={post} /></Reveal>
       <BlogRelatedStories currentPost={post} />
-      <Reveal className="w-full" distance={16}><BlogNextMeal /></Reveal>
+      <Reveal className="app-reveal-full" distance={16}><BlogNextMeal /></Reveal>
     </main>
     <Footer data={aboutData.footer} />
   </div>;

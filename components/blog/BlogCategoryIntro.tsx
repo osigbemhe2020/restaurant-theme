@@ -28,7 +28,7 @@ export default function BlogCategoryIntro({ category }: BlogCategoryIntroProps) 
             fill
             priority
             sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 560px"
-            className="object-cover"
+            className="site-image-cover"
           />
         </div>
       </div>

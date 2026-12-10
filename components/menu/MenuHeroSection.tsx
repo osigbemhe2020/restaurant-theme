@@ -44,7 +44,7 @@ export default function MenuHeroSection({
               fill
               priority
               sizes="(max-width: 768px) 280px, (max-width: 1024px) 460px, 560px"
-              className="object-cover"
+              className="site-image-cover"
             />
           </div>
         </div>

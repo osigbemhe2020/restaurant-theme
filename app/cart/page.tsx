@@ -4,7 +4,6 @@ import Header from '@/components/landing/Header';
 import Footer from '@/components/landing/Footer';
 import CartHero from '@/components/cart/CartHero';
 import CartContents from '@/components/cart/CartContents';
-import '@/components/cart/cart.css';
 
 export const metadata: Metadata = {
   title: 'Your Bag | SME PAD',
@@ -13,11 +12,11 @@ export const metadata: Metadata = {
 
 export default function CartPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-background">
+    <div className="app-route-page">
       <Header />
-      <main className="flex flex-1 flex-col">
-<Reveal className="w-full" distance={16}><CartHero /></Reveal>
-<Reveal className="w-full" distance={16}><CartContents /></Reveal>
+      <main className="app-route-main">
+<Reveal className="app-reveal-full" distance={16}><CartHero /></Reveal>
+<Reveal className="app-reveal-full" distance={16}><CartContents /></Reveal>
       </main>
       <Footer />
     </div>

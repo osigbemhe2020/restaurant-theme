@@ -3,8 +3,6 @@ import Header from '@/components/landing/Header';
 import Footer from '@/components/landing/Footer';
 import CheckoutHero from '@/components/checkout/CheckoutHero';
 import CheckoutFlow from '@/components/checkout/CheckoutFlow';
-import '@/components/cart/cart.css';
-import '@/components/checkout/checkout.css';
 
 export const metadata: Metadata = {
   title: 'Checkout | SME PAD',
@@ -12,9 +10,9 @@ export const metadata: Metadata = {
 };
 
 export default function CheckoutPage() {
-  return <div className="flex min-h-screen flex-col bg-background">
+  return <div className="app-route-page">
     <Header />
-    <main className="flex flex-1 flex-col">
+    <main className="app-route-main">
       <CheckoutHero />
       <CheckoutFlow />
     </main>

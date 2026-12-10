@@ -15,7 +15,7 @@ export default function FeaturedPostSection() {
             fill
             priority
             sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 660px"
-            className="object-cover"
+            className="site-image-cover"
           />
         </div>
         <div className="featured-copy">
